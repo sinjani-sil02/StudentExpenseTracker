@@ -1,0 +1,11 @@
+# Compiled Java files
+bin/
+
+# Generated CSV files
+expenses.csv
+
+# VS Code workspace files
+.vscode/
+
+# Local database configuration
+Database.java
